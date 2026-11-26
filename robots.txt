@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://block3fund.com/sitemap.xml
